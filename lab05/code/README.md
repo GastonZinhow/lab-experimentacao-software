@@ -54,6 +54,7 @@ Etapas atuais:
 | `etapas/02_normalizar.py` | Converte os dados brutos no formato comum, aplica o mapa de componentes e as regras pelo título, valida | `dados/processados/incidentes.csv`, `resultados/tabelas/validacao.md` |
 | `etapas/03_descritiva.py` | Resume frequência, duração, MTBF e impacto e gera um painel navegável mais três gráficos individuais | `resultados/tabelas/descritiva.csv` e `resultados/figuras/*.html` |
 | `etapas/04_triangulacao.py` | Extrai os 12 relatórios mensais locais e cruza com a normalização | `dados/brutos/github/relatorios_mensais.csv` e `resultados/tabelas/triangulacao.csv` |
+| `etapas/05_testes.py` | Testes de hipótese (Wilcoxon pareado, Poisson exato, Mann-Whitney, Welch no log), Cliff's δ e razão de taxas com IC 95% por bootstrap, por componente (Holm) e sensibilidades | `resultados/tabelas/testes.csv` e `resultados/tabelas/testes.md` |
 
 Para baixar o que falta no cache (a única etapa que usa a internet, 1 req/s):
 
@@ -91,3 +92,7 @@ Cada seção é um arquivo `secoes/secao_<N>_<nome>.py` com uma função `render
 o `dashboard.py` não precisa ser editado. Seções ainda inexistentes aparecem como
 "em construção". Cores, janela e leitura dos dados ficam em `dashboard_comum.py`.
 O plano de análise está em `lab05/docs/plano_analise.md`.
+
+As seções 3 (dados), 4 (frequência), 5 (recuperação) e 6 (triangulação) **só leem**
+`resultados/tabelas/` e `dados/brutos/resumo_coleta.json`: o dashboard não recalcula
+nada. Para atualizar os números, rode o comando único e recarregue a página.
