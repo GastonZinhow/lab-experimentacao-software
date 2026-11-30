@@ -54,6 +54,54 @@ def carregar_incidentes(
     return tabela, eh_exemplo
 
 
+PASTA_TABELAS = PASTA_RESULTADOS / "tabelas"
+ARQUIVO_RESUMO_COLETA = PASTA_DADOS / "brutos" / "resumo_coleta.json"
+
+
+def ler_tabela(nome: str, pasta: Path | None = None) -> pd.DataFrame | None:
+    """Lê ``resultados/tabelas/<nome>``; devolve ``None`` se o comando único ainda não o gerou."""
+    caminho = (pasta or PASTA_TABELAS) / nome
+    if not caminho.exists():
+        return None
+    return pd.read_csv(caminho, dtype={"id_status": str})
+
+
+def ler_texto(nome: str, pasta: Path | None = None) -> str | None:
+    caminho = (pasta or PASTA_TABELAS) / nome
+    return caminho.read_text(encoding="utf-8") if caminho.exists() else None
+
+
+def secao_markdown(texto: str, titulo: str) -> str:
+    """Trecho de um markdown gerado entre ``## <titulo>`` e o próximo ``## ``."""
+    marcador = f"## {titulo}"
+    if marcador not in texto:
+        return ""
+    trecho = texto.split(marcador, 1)[1]
+    return trecho.split("\n## ", 1)[0].strip()
+
+
+def conclusao_testes(hipotese: str, pasta: Path | None = None) -> str | None:
+    """Frase de conclusão de ``testes.md`` para ``H-F`` ou ``H-R``."""
+    texto = ler_texto("testes.md", pasta)
+    if texto is None:
+        return None
+    for linha in secao_markdown(texto, "Conclusões").splitlines():
+        if f"({hipotese}):**" in linha:
+            return linha.split(":**", 1)[1].strip()
+    return None
+
+
+def avisar_falta(nome: str) -> None:
+    import streamlit as st
+
+    st.info(f"`resultados/tabelas/{nome}` ainda não existe. Rode `python lab05/code/run_all.py`.")
+
+
+def formatar(valor: float, casas: int = 2) -> str:
+    """Número com vírgula decimal."""
+    return f"{valor:,.{casas}f}".replace(",", "X").replace(".", ",").replace("X", ".")
+
+
 def avisar_se_exemplo(eh_exemplo: bool) -> None:
     """Mostra na seção que os números ainda são fictícios."""
     if eh_exemplo:
