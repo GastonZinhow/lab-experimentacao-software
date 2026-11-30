@@ -55,6 +55,7 @@ Etapas atuais:
 | `etapas/03_descritiva.py` | Resume frequência, duração, MTBF e impacto e gera um painel navegável mais três gráficos individuais | `resultados/tabelas/descritiva.csv` e `resultados/figuras/*.html` |
 | `etapas/04_triangulacao.py` | Extrai os 12 relatórios mensais locais e cruza com a normalização | `dados/brutos/github/relatorios_mensais.csv` e `resultados/tabelas/triangulacao.csv` |
 | `etapas/05_testes.py` | Testes de hipótese (Wilcoxon pareado, Poisson exato, Mann-Whitney, Welch no log), Cliff's δ e razão de taxas com IC 95% por bootstrap, por componente (Holm) e sensibilidades | `resultados/tabelas/testes.csv` e `resultados/tabelas/testes.md` |
+| `etapas/06_disponibilidade.py` | Disponibilidade mensal em várias definições (qualquer incidente, componentes equivalentes, só major/critical, um componente) ao lado do uptime oficial por componente e do projeto independente | `resultados/tabelas/disponibilidade.csv` e `resultados/figuras/disponibilidade.html` |
 
 Para baixar o que falta no cache (a única etapa que usa a internet, 1 req/s):
 
@@ -75,6 +76,7 @@ cd lab05/code
 python -m coleta.github --inicio 2026-10-01T00:00:00Z --fim 2026-10-31T23:59:59Z
 python -m coleta.github --inicio 2025-11-01T00:00:00Z --fim 2026-10-31T23:59:59Z --so-listar
 python -m coleta.gitlab --inicio 2026-10-01T00:00:00Z --fim 2026-10-31T23:59:59Z
+python -m coleta.uptime_github --baixar   # uptime oficial por componente (issue #111)
 ```
 
 O `all.ics` do GitLab está em um caminho bloqueado pelo robots.txt; ele foi salvo

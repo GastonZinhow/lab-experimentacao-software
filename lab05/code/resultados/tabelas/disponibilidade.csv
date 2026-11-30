@@ -1,0 +1,252 @@
+plataforma,definicao,mes,disponibilidade,minutos_indisponivel,minutos_mes,n_incidentes,fonte,observacao
+github,qualquer_incidente,2025-11,0.924444,3264.0333333333333,43200.0,16,incidentes.csv,"qualquer incidente, qualquer componente, janelas unidas"
+github,qualquer_incidente,2025-12,0.973273,1193.0833333333335,44640.0,13,incidentes.csv,"qualquer incidente, qualquer componente, janelas unidas"
+github,qualquer_incidente,2026-01,0.948233,2310.9,44640.0,24,incidentes.csv,"qualquer incidente, qualquer componente, janelas unidas"
+github,qualquer_incidente,2026-02,0.898329,4099.383333333333,40320.0,37,incidentes.csv,"qualquer incidente, qualquer componente, janelas unidas"
+github,qualquer_incidente,2026-03,0.916435,3730.3499999999995,44640.0,30,incidentes.csv,"qualquer incidente, qualquer componente, janelas unidas"
+github,qualquer_incidente,2026-04,0.809961,8209.666666666666,43200.0,27,incidentes.csv,"qualquer incidente, qualquer componente, janelas unidas"
+github,qualquer_incidente,2026-05,0.950221,2222.15,44640.0,19,incidentes.csv,"qualquer incidente, qualquer componente, janelas unidas"
+github,qualquer_incidente,2026-06,0.925048,3237.9333333333334,43200.0,21,incidentes.csv,"qualquer incidente, qualquer componente, janelas unidas"
+github,qualquer_incidente,2026-07,0.942296,2575.9166666666665,44640.0,25,incidentes.csv,"qualquer incidente, qualquer componente, janelas unidas"
+github,qualquer_incidente,2026-08,0.898622,4525.533333333333,44640.0,26,incidentes.csv,"qualquer incidente, qualquer componente, janelas unidas"
+github,qualquer_incidente,2026-09,0.935677,2778.75,43200.0,14,incidentes.csv,"qualquer incidente, qualquer componente, janelas unidas"
+github,qualquer_incidente,2026-10,0.927154,3251.8333333333335,44640.0,22,incidentes.csv,"qualquer incidente, qualquer componente, janelas unidas"
+github,componentes_equivalentes,2025-11,0.984684,661.6333333333333,43200.0,6,incidentes.csv,só categorias que existem nas duas plataformas
+github,componentes_equivalentes,2025-12,0.986278,612.55,44640.0,7,incidentes.csv,só categorias que existem nas duas plataformas
+github,componentes_equivalentes,2026-01,0.984647,685.35,44640.0,11,incidentes.csv,só categorias que existem nas duas plataformas
+github,componentes_equivalentes,2026-02,0.964420,1434.5833333333335,40320.0,15,incidentes.csv,só categorias que existem nas duas plataformas
+github,componentes_equivalentes,2026-03,0.952197,2133.916666666667,44640.0,13,incidentes.csv,só categorias que existem nas duas plataformas
+github,componentes_equivalentes,2026-04,0.892353,4650.333333333333,43200.0,10,incidentes.csv,só categorias que existem nas duas plataformas
+github,componentes_equivalentes,2026-05,0.964066,1604.0833333333335,44640.0,12,incidentes.csv,só categorias que existem nas duas plataformas
+github,componentes_equivalentes,2026-06,0.987822,526.1,43200.0,6,incidentes.csv,só categorias que existem nas duas plataformas
+github,componentes_equivalentes,2026-07,0.961798,1705.3166666666666,44640.0,15,incidentes.csv,só categorias que existem nas duas plataformas
+github,componentes_equivalentes,2026-08,0.952369,2126.2333333333336,44640.0,12,incidentes.csv,só categorias que existem nas duas plataformas
+github,componentes_equivalentes,2026-09,0.967143,1419.4166666666665,43200.0,6,incidentes.csv,só categorias que existem nas duas plataformas
+github,componentes_equivalentes,2026-10,0.945056,2452.7000000000003,44640.0,14,incidentes.csv,só categorias que existem nas duas plataformas
+github,major_critical,2025-11,0.993050,300.25,43200.0,3,incidentes.csv,só incidentes major/critical
+github,major_critical,2025-12,0.991609,374.5833333333333,44640.0,5,incidentes.csv,só incidentes major/critical
+github,major_critical,2026-01,0.995528,199.61666666666667,44640.0,3,incidentes.csv,só incidentes major/critical
+github,major_critical,2026-02,0.982055,723.5499999999998,40320.0,7,incidentes.csv,só incidentes major/critical
+github,major_critical,2026-03,0.986850,587.0333333333333,44640.0,6,incidentes.csv,só incidentes major/critical
+github,major_critical,2026-04,0.938470,2658.1000000000004,43200.0,10,incidentes.csv,só incidentes major/critical
+github,major_critical,2026-05,0.975853,1077.9,44640.0,9,incidentes.csv,só incidentes major/critical
+github,major_critical,2026-06,0.990719,400.93333333333334,43200.0,6,incidentes.csv,só incidentes major/critical
+github,major_critical,2026-07,0.961861,1702.5166666666664,44640.0,14,incidentes.csv,só incidentes major/critical
+github,major_critical,2026-08,0.951602,2160.4666666666667,44640.0,8,incidentes.csv,só incidentes major/critical
+github,major_critical,2026-09,0.979723,875.9666666666666,43200.0,4,incidentes.csv,só incidentes major/critical
+github,major_critical,2026-10,0.973086,1201.45,44640.0,10,incidentes.csv,só incidentes major/critical
+github,git,2025-11,0.997853,92.73333333333333,43200.0,2,incidentes.csv,só a categoria git
+github,git,2025-12,0.997183,125.76666666666667,44640.0,1,incidentes.csv,só a categoria git
+github,git,2026-01,0.993487,290.75,44640.0,2,incidentes.csv,só a categoria git
+github,git,2026-02,0.989330,430.2,40320.0,5,incidentes.csv,só a categoria git
+github,git,2026-03,0.983929,717.4000000000001,44640.0,3,incidentes.csv,só a categoria git
+github,git,2026-04,1.000000,0.0,43200.0,0,incidentes.csv,só a categoria git
+github,git,2026-05,0.994720,235.71666666666667,44640.0,4,incidentes.csv,só a categoria git
+github,git,2026-06,1.000000,0.0,43200.0,0,incidentes.csv,só a categoria git
+github,git,2026-07,0.998090,85.28333333333333,44640.0,1,incidentes.csv,só a categoria git
+github,git,2026-08,0.988651,506.6166666666666,44640.0,2,incidentes.csv,só a categoria git
+github,git,2026-09,1.000000,0.0,43200.0,0,incidentes.csv,só a categoria git
+github,git,2026-10,0.997352,118.21666666666667,44640.0,2,incidentes.csv,só a categoria git
+github,ci_cd,2025-11,0.993471,282.05,43200.0,3,incidentes.csv,só a categoria ci_cd
+github,ci_cd,2025-12,0.991359,385.73333333333335,44640.0,4,incidentes.csv,só a categoria ci_cd
+github,ci_cd,2026-01,0.986776,590.3166666666666,44640.0,9,incidentes.csv,só a categoria ci_cd
+github,ci_cd,2026-02,0.971501,1149.0666666666666,40320.0,9,incidentes.csv,só a categoria ci_cd
+github,ci_cd,2026-03,0.988662,506.1333333333334,44640.0,7,incidentes.csv,só a categoria ci_cd
+github,ci_cd,2026-04,0.976500,1015.2,43200.0,5,incidentes.csv,só a categoria ci_cd
+github,ci_cd,2026-05,0.977917,985.7833333333333,44640.0,7,incidentes.csv,só a categoria ci_cd
+github,ci_cd,2026-06,0.997169,122.3,43200.0,2,incidentes.csv,só a categoria ci_cd
+github,ci_cd,2026-07,0.968989,1384.3333333333333,44640.0,10,incidentes.csv,só a categoria ci_cd
+github,ci_cd,2026-08,0.963316,1637.5833333333333,44640.0,7,incidentes.csv,só a categoria ci_cd
+github,ci_cd,2026-09,0.996664,144.11666666666667,43200.0,2,incidentes.csv,só a categoria ci_cd
+github,ci_cd,2026-10,0.950762,2197.9666666666667,44640.0,12,incidentes.csv,só a categoria ci_cd
+gitlab,qualquer_incidente,2025-11,0.854196,6298.75,43200.0,7,incidentes.csv,"qualquer incidente, qualquer componente, janelas unidas"
+gitlab,qualquer_incidente,2025-12,0.824566,7831.383333333333,44640.0,7,incidentes.csv,"qualquer incidente, qualquer componente, janelas unidas"
+gitlab,qualquer_incidente,2026-01,0.831721,7511.966666666666,44640.0,7,incidentes.csv,"qualquer incidente, qualquer componente, janelas unidas"
+gitlab,qualquer_incidente,2026-02,0.691324,12445.800000000001,40320.0,11,incidentes.csv,"qualquer incidente, qualquer componente, janelas unidas"
+gitlab,qualquer_incidente,2026-03,0.770111,10262.266666666666,44640.0,20,incidentes.csv,"qualquer incidente, qualquer componente, janelas unidas"
+gitlab,qualquer_incidente,2026-04,0.937833,2685.6000000000004,43200.0,10,incidentes.csv,"qualquer incidente, qualquer componente, janelas unidas"
+gitlab,qualquer_incidente,2026-05,0.822614,7918.533333333336,44640.0,13,incidentes.csv,"qualquer incidente, qualquer componente, janelas unidas"
+gitlab,qualquer_incidente,2026-06,0.921961,3371.2999999999997,43200.0,11,incidentes.csv,"qualquer incidente, qualquer componente, janelas unidas"
+gitlab,qualquer_incidente,2026-07,0.912838,3890.9166666666665,44640.0,7,incidentes.csv,"qualquer incidente, qualquer componente, janelas unidas"
+gitlab,qualquer_incidente,2026-08,0.899082,4504.966666666666,44640.0,13,incidentes.csv,"qualquer incidente, qualquer componente, janelas unidas"
+gitlab,qualquer_incidente,2026-09,0.884645,4983.349999999999,43200.0,11,incidentes.csv,"qualquer incidente, qualquer componente, janelas unidas"
+gitlab,qualquer_incidente,2026-10,0.798528,8993.716666666667,44640.0,16,incidentes.csv,"qualquer incidente, qualquer componente, janelas unidas"
+gitlab,componentes_equivalentes,2025-11,0.965237,1501.75,43200.0,5,incidentes.csv,só categorias que existem nas duas plataformas
+gitlab,componentes_equivalentes,2025-12,0.827125,7717.15,44640.0,5,incidentes.csv,só categorias que existem nas duas plataformas
+gitlab,componentes_equivalentes,2026-01,0.977496,1004.5833333333334,44640.0,4,incidentes.csv,só categorias que existem nas duas plataformas
+gitlab,componentes_equivalentes,2026-02,0.732837,10772.016666666666,40320.0,5,incidentes.csv,só categorias que existem nas duas plataformas
+gitlab,componentes_equivalentes,2026-03,0.908314,4092.85,44640.0,13,incidentes.csv,só categorias que existem nas duas plataformas
+gitlab,componentes_equivalentes,2026-04,0.958002,1814.3000000000002,43200.0,8,incidentes.csv,só categorias que existem nas duas plataformas
+gitlab,componentes_equivalentes,2026-05,0.981736,815.2833333333333,44640.0,8,incidentes.csv,só categorias que existem nas duas plataformas
+gitlab,componentes_equivalentes,2026-06,0.966410,1451.1,43200.0,5,incidentes.csv,só categorias que existem nas duas plataformas
+gitlab,componentes_equivalentes,2026-07,0.927258,3247.2000000000003,44640.0,4,incidentes.csv,só categorias que existem nas duas plataformas
+gitlab,componentes_equivalentes,2026-08,0.947001,2365.8833333333337,44640.0,8,incidentes.csv,só categorias que existem nas duas plataformas
+gitlab,componentes_equivalentes,2026-09,0.907169,4010.2999999999997,43200.0,8,incidentes.csv,só categorias que existem nas duas plataformas
+gitlab,componentes_equivalentes,2026-10,0.845141,6912.916666666666,44640.0,13,incidentes.csv,só categorias que existem nas duas plataformas
+gitlab,git,2025-11,1.000000,0.0,43200.0,0,incidentes.csv,só a categoria git
+gitlab,git,2025-12,0.961895,1701.0166666666667,44640.0,2,incidentes.csv,só a categoria git
+gitlab,git,2026-01,0.993287,299.65,44640.0,1,incidentes.csv,só a categoria git
+gitlab,git,2026-02,0.796883,8189.6833333333325,40320.0,2,incidentes.csv,só a categoria git
+gitlab,git,2026-03,0.996642,149.9,44640.0,2,incidentes.csv,só a categoria git
+gitlab,git,2026-04,0.983580,709.3333333333334,43200.0,1,incidentes.csv,só a categoria git
+gitlab,git,2026-05,0.993309,298.68333333333334,44640.0,2,incidentes.csv,só a categoria git
+gitlab,git,2026-06,0.996791,138.63333333333333,43200.0,1,incidentes.csv,só a categoria git
+gitlab,git,2026-07,1.000000,0.0,44640.0,0,incidentes.csv,só a categoria git
+gitlab,git,2026-08,0.982280,791.0,44640.0,2,incidentes.csv,só a categoria git
+gitlab,git,2026-09,0.976362,1021.15,43200.0,1,incidentes.csv,só a categoria git
+gitlab,git,2026-10,1.000000,0.0,44640.0,0,incidentes.csv,só a categoria git
+gitlab,ci_cd,2025-11,0.976437,1017.9333333333334,43200.0,3,incidentes.csv,só a categoria ci_cd
+gitlab,ci_cd,2025-12,0.876014,5534.75,44640.0,1,incidentes.csv,só a categoria ci_cd
+gitlab,ci_cd,2026-01,0.986123,619.45,44640.0,2,incidentes.csv,só a categoria ci_cd
+gitlab,ci_cd,2026-02,0.952829,1901.9333333333332,40320.0,2,incidentes.csv,só a categoria ci_cd
+gitlab,ci_cd,2026-03,0.947714,2334.05,44640.0,6,incidentes.csv,só a categoria ci_cd
+gitlab,ci_cd,2026-04,0.975467,1059.8166666666668,43200.0,4,incidentes.csv,só a categoria ci_cd
+gitlab,ci_cd,2026-05,0.994785,232.8,44640.0,3,incidentes.csv,só a categoria ci_cd
+gitlab,ci_cd,2026-06,0.987929,521.4833333333333,43200.0,3,incidentes.csv,só a categoria ci_cd
+gitlab,ci_cd,2026-07,0.998883,49.85,44640.0,1,incidentes.csv,só a categoria ci_cd
+gitlab,ci_cd,2026-08,0.992783,322.16666666666663,44640.0,2,incidentes.csv,só a categoria ci_cd
+gitlab,ci_cd,2026-09,0.977758,960.85,43200.0,3,incidentes.csv,só a categoria ci_cd
+gitlab,ci_cd,2026-10,0.969228,1373.65,44640.0,7,incidentes.csv,só a categoria ci_cd
+github,qualquer_incidente_ate_12_06,2026-06,0.867636,2257.0666666666666,17052.0,11,incidentes.csv,"qualquer incidente, de 2026-06-01 até 2026-06-12T20:12:00Z (data da matéria do The Register)"
+github,oficial:API Requests,2025-11,1.000000,0.0,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:API Requests,2025-12,0.999246,33.68,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:API Requests,2026-01,0.999028,43.38333333333333,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:API Requests,2026-02,0.999195,32.45,40320,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:API Requests,2026-03,0.999510,21.89,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:API Requests,2026-04,1.000000,0.0,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:API Requests,2026-05,1.000000,0.0,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:API Requests,2026-06,0.998327,72.28333333333333,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:API Requests,2026-07,0.999085,40.86,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:API Requests,2026-08,0.997056,131.4,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:API Requests,2026-09,1.000000,0.0,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:API Requests,2026-10,1.000000,0.0,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Actions,2025-11,0.999236,32.989999999999995,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Actions,2025-12,0.997566,108.66,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Actions,2026-01,0.998616,61.781666666666666,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Actions,2026-02,0.986970,525.3733333333333,40320,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Actions,2026-03,0.993963,269.50333333333333,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Actions,2026-04,1.000000,0.0,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Actions,2026-05,0.996344,163.215,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Actions,2026-06,0.999899,4.375,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Actions,2026-07,0.995354,207.37666666666667,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Actions,2026-08,0.983169,751.3383333333334,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Actions,2026-09,1.000000,0.0,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Actions,2026-10,0.996589,152.28333333333333,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Codespaces,2025-11,0.998636,58.925,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Codespaces,2025-12,0.999302,31.169999999999998,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Codespaces,2026-01,1.000000,0.0,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Codespaces,2026-02,0.990569,380.2633333333333,40320,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Codespaces,2026-03,0.997262,122.24,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Codespaces,2026-04,0.996039,171.095,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Codespaces,2026-05,1.000000,0.0,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Codespaces,2026-06,1.000000,0.0,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Codespaces,2026-07,0.999401,26.725,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Codespaces,2026-08,1.000000,0.0,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Codespaces,2026-09,1.000000,0.0,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Codespaces,2026-10,1.000000,0.0,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Copilot,2025-11,0.999033,41.785,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Copilot,2025-12,0.998498,67.065,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Copilot,2026-01,0.996295,165.38833333333332,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Copilot,2026-02,0.992680,295.135,40320,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Copilot,2026-03,0.999199,35.76,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Copilot,2026-04,0.998433,67.70166666666667,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Copilot,2026-05,0.999341,29.4,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Copilot,2026-06,0.998757,53.71666666666667,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Copilot,2026-07,1.000000,0.0,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Copilot,2026-08,0.990942,404.35,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Copilot,2026-09,1.000000,0.0,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Copilot,2026-10,1.000000,0.0,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Copilot AI Model Providers,2026-04,1.000000,0.0,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Copilot AI Model Providers,2026-05,0.996998,134.0,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Copilot AI Model Providers,2026-06,0.999896,4.48,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Copilot AI Model Providers,2026-07,0.999851,6.655,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Copilot AI Model Providers,2026-08,0.997151,127.18,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Copilot AI Model Providers,2026-09,0.998488,65.30499999999999,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Copilot AI Model Providers,2026-10,1.000000,0.0,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Git Operations,2025-11,0.998159,79.53666666666666,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Git Operations,2025-12,0.999522,21.32,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Git Operations,2026-01,1.000000,0.0,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Git Operations,2026-02,0.998259,70.2,40320,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Git Operations,2026-03,0.995245,212.27333333333334,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Git Operations,2026-04,1.000000,0.0,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Git Operations,2026-05,0.999940,2.7,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Git Operations,2026-06,1.000000,0.0,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Git Operations,2026-07,1.000000,0.0,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Git Operations,2026-08,1.000000,0.0,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Git Operations,2026-09,1.000000,0.0,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Git Operations,2026-10,0.999847,6.85,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Issues,2025-11,1.000000,0.0,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Issues,2025-12,0.998320,74.99499999999999,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Issues,2026-01,0.997610,106.7,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Issues,2026-02,0.996965,122.36833333333333,40320,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Issues,2026-03,0.996096,174.27166666666665,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Issues,2026-04,1.000000,0.0,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Issues,2026-05,1.000000,0.0,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Issues,2026-06,0.999598,17.366666666666667,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Issues,2026-07,1.000000,0.0,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Issues,2026-08,0.997083,130.23333333333332,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Issues,2026-09,1.000000,0.0,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Issues,2026-10,1.000000,0.0,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Packages,2025-11,0.998008,86.055,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Packages,2025-12,0.999302,31.169999999999998,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Packages,2026-01,1.000000,0.0,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Packages,2026-02,0.999564,17.589999999999996,40320,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Packages,2026-03,0.999627,16.66,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Packages,2026-04,1.000000,0.0,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Packages,2026-05,1.000000,0.0,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Packages,2026-06,1.000000,0.0,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Packages,2026-07,1.000000,0.0,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Packages,2026-08,1.000000,0.0,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Packages,2026-09,1.000000,0.0,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Packages,2026-10,1.000000,0.0,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Pages,2025-11,1.000000,0.0,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Pages,2025-12,0.999302,31.169999999999998,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Pages,2026-01,1.000000,0.0,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Pages,2026-02,0.997713,92.225,40320,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Pages,2026-03,1.000000,0.0,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Pages,2026-04,0.999211,34.1,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Pages,2026-05,0.999705,13.183333333333334,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Pages,2026-06,1.000000,0.0,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Pages,2026-07,1.000000,0.0,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Pages,2026-08,0.989884,451.56666666666666,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Pages,2026-09,1.000000,0.0,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Pages,2026-10,1.000000,0.0,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Pull Requests,2025-11,1.000000,0.0,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Pull Requests,2025-12,0.999063,41.825,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Pull Requests,2026-01,0.997558,109.00500000000001,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Pull Requests,2026-02,0.996528,140.0,40320,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Pull Requests,2026-03,0.995442,203.45833333333334,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Pull Requests,2026-04,0.995590,190.51666666666668,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Pull Requests,2026-05,0.995935,181.46666666666667,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Pull Requests,2026-06,1.000000,0.0,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Pull Requests,2026-07,0.999575,18.983333333333334,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Pull Requests,2026-08,0.997135,127.905,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Pull Requests,2026-09,0.998320,72.56666666666666,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Pull Requests,2026-10,0.999755,10.95,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Webhooks,2025-11,1.000000,0.0,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Webhooks,2025-12,0.999302,31.169999999999998,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Webhooks,2026-01,0.999482,23.134999999999998,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Webhooks,2026-02,0.997668,94.02,40320,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Webhooks,2026-03,0.992432,337.84499999999997,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Webhooks,2026-04,1.000000,0.0,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Webhooks,2026-05,1.000000,0.0,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Webhooks,2026-06,1.000000,0.0,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Webhooks,2026-07,1.000000,0.0,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Webhooks,2026-08,0.999715,12.735000000000001,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Webhooks,2026-09,1.000000,0.0,43200,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial:Webhooks,2026-10,0.999744,11.416666666666666,44640,,githubstatus.com/uptime,"uptime oficial do componente: 1 − (major + 0,3·partial)/tempo do mês"
+github,oficial_mediana_componentes,2025-11,0.999618,,,,githubstatus.com/uptime,mediana do uptime oficial entre os componentes do mês
+github,oficial_mediana_componentes,2025-12,0.999274,,,,githubstatus.com/uptime,mediana do uptime oficial entre os componentes do mês
+github,oficial_mediana_componentes,2026-01,0.999255,,,,githubstatus.com/uptime,mediana do uptime oficial entre os componentes do mês
+github,oficial_mediana_componentes,2026-02,0.997317,,,,githubstatus.com/uptime,mediana do uptime oficial entre os componentes do mês
+github,oficial_mediana_componentes,2026-03,0.996679,,,,githubstatus.com/uptime,mediana do uptime oficial entre os componentes do mês
+github,oficial_mediana_componentes,2026-04,1.000000,,,,githubstatus.com/uptime,mediana do uptime oficial entre os componentes do mês
+github,oficial_mediana_componentes,2026-05,0.999940,,,,githubstatus.com/uptime,mediana do uptime oficial entre os componentes do mês
+github,oficial_mediana_componentes,2026-06,1.000000,,,,githubstatus.com/uptime,mediana do uptime oficial entre os componentes do mês
+github,oficial_mediana_componentes,2026-07,1.000000,,,,githubstatus.com/uptime,mediana do uptime oficial entre os componentes do mês
+github,oficial_mediana_componentes,2026-08,0.997135,,,,githubstatus.com/uptime,mediana do uptime oficial entre os componentes do mês
+github,oficial_mediana_componentes,2026-09,1.000000,,,,githubstatus.com/uptime,mediana do uptime oficial entre os componentes do mês
+github,oficial_mediana_componentes,2026-10,1.000000,,,,githubstatus.com/uptime,mediana do uptime oficial entre os componentes do mês
+github,independente_the_register,2026-04,0.783300,,,,https://assets.theregister.com/2026/06/12/202615/,"The Missing GitHub Status Page, citado pelo The Register em 12/06/2026"
+github,independente_the_register,2026-05,0.938600,,,,https://assets.theregister.com/2026/06/12/202615/,"The Missing GitHub Status Page, citado pelo The Register em 12/06/2026"
+github,independente_the_register,2026-06,0.883900,,,,https://assets.theregister.com/2026/06/12/202615/,"The Missing GitHub Status Page, citado pelo The Register em 12/06/2026 (junho até 12/06, mês parcial)"
