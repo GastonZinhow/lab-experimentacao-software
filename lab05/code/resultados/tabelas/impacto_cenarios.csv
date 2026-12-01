@@ -1,0 +1,36 @@
+indicador,plataforma,cenario,valor,unidade,calculo,observacao
+horas_incidente_por_organizacao_mes,github,otimista,7.441187,h/mês,incidentes/mês × Q1 da duração,uma organização que usa todos os componentes equivalentes
+horas_incidente_ci_por_organizacao_mes,github,otimista,4.555667,h/mês,incidentes/mês × Q1 da duração,só a categoria ci_cd
+horas_organizacao_afetadas_mes,github,otimista,1488237.500000,horas-organização/mês,"4.000.000 organizações × 7,44 h/mês × 5% afetadas","exposição: horas em que a organização tinha um serviço usado em incidente, não horas de trabalho perdidas"
+horas_incidente_por_organizacao_mes,gitlab,otimista,11.719292,h/mês,incidentes/mês × Q1 da duração,uma organização que usa todos os componentes equivalentes
+horas_incidente_ci_por_organizacao_mes,gitlab,otimista,5.029431,h/mês,incidentes/mês × Q1 da duração,só a categoria ci_cd
+horas_organizacao_afetadas_mes,gitlab,otimista,58596.458333,horas-organização/mês,"100.000 organizações × 11,72 h/mês × 5% afetadas","exposição: horas em que a organização tinha um serviço usado em incidente, não horas de trabalho perdidas"
+jobs_ci_afetados_mes,github,otimista,1180520.928463,jobs/mês,"5.182.648 jobs/h × 4,56 h/mês de incidente de CI × 5%",supõe jobs distribuídos por igual ao longo do ano (Octoverse: out/25 a set/26)
+jobs_ci_afetados_pct_mes,github,otimista,0.031203,% dos jobs do mês,"jobs afetados / (45,4 bi / 12)",
+jobs_ci_afetados_mes,gitlab,otimista,,jobs/mês,,não estimável: o GitLab não publica nº de pipelines/jobs do GitLab.com (ver criterios.md)
+diferenca_horas_por_organizacao_mes,gitlab-github,otimista,4.278104,h/mês,"11,72 − 7,44",positivo: uma organização no GitLab passa mais horas por mês com incidente aberto
+diferenca_horas_organizacao_gitlab_mes,gitlab,otimista,21390.520833,horas-organização/mês,"4,28 h/mês × 100.000 organizações × 5%",horas a mais em relação ao que seria com os números do GitHub
+horas_incidente_por_organizacao_mes,github,central,14.660903,h/mês,incidentes/mês × mediana da duração,uma organização que usa todos os componentes equivalentes
+horas_incidente_ci_por_organizacao_mes,github,central,8.799722,h/mês,incidentes/mês × mediana da duração,só a categoria ci_cd
+horas_organizacao_afetadas_mes,github,central,16420211.111111,horas-organização/mês,"4.000.000 organizações × 14,66 h/mês × 28% afetadas","exposição: horas em que a organização tinha um serviço usado em incidente, não horas de trabalho perdidas"
+horas_incidente_por_organizacao_mes,gitlab,central,22.693250,h/mês,incidentes/mês × mediana da duração,uma organização que usa todos os componentes equivalentes
+horas_incidente_ci_por_organizacao_mes,gitlab,central,8.358403,h/mês,incidentes/mês × mediana da duração,só a categoria ci_cd
+horas_organizacao_afetadas_mes,gitlab,central,635411.000000,horas-organização/mês,"100.000 organizações × 22,69 h/mês × 28% afetadas","exposição: horas em que a organização tinha um serviço usado em incidente, não horas de trabalho perdidas"
+jobs_ci_afetados_mes,github,central,12769642.567225,jobs/mês,"5.182.648 jobs/h × 8,80 h/mês de incidente de CI × 28%",supõe jobs distribuídos por igual ao longo do ano (Octoverse: out/25 a set/26)
+jobs_ci_afetados_pct_mes,github,central,0.337524,% dos jobs do mês,"jobs afetados / (45,4 bi / 12)",
+jobs_ci_afetados_mes,gitlab,central,,jobs/mês,,não estimável: o GitLab não publica nº de pipelines/jobs do GitLab.com (ver criterios.md)
+diferenca_horas_por_organizacao_mes,gitlab-github,central,8.032347,h/mês,"22,69 − 14,66",positivo: uma organização no GitLab passa mais horas por mês com incidente aberto
+diferenca_horas_organizacao_gitlab_mes,gitlab,central,224905.722222,horas-organização/mês,"8,03 h/mês × 100.000 organizações × 28%",horas a mais em relação ao que seria com os números do GitHub
+horas_incidente_por_organizacao_mes,github,pessimista,27.794745,h/mês,horas unidas medidas (todo o tempo com incidente aberto),uma organização que usa todos os componentes equivalentes
+horas_incidente_ci_por_organizacao_mes,github,pessimista,14.445255,h/mês,horas unidas medidas (todo o tempo com incidente aberto),só a categoria ci_cd
+horas_organizacao_afetadas_mes,github,pessimista,72266337.962963,horas-organização/mês,"4.000.000 organizações × 27,79 h/mês × 65% afetadas","exposição: horas em que a organização tinha um serviço usado em incidente, não horas de trabalho perdidas"
+horas_incidente_por_organizacao_mes,gitlab,pessimista,63.479630,h/mês,horas unidas medidas (todo o tempo com incidente aberto),uma organização que usa todos os componentes equivalentes
+horas_incidente_ci_por_organizacao_mes,gitlab,pessimista,22.123241,h/mês,horas unidas medidas (todo o tempo com incidente aberto),só a categoria ci_cd
+horas_organizacao_afetadas_mes,gitlab,pessimista,4126175.925926,horas-organização/mês,"100.000 organizações × 63,48 h/mês × 65% afetadas","exposição: horas em que a organização tinha um serviço usado em incidente, não horas de trabalho perdidas"
+jobs_ci_afetados_mes,github,pessimista,48662039.283147,jobs/mês,"5.182.648 jobs/h × 14,45 h/mês de incidente de CI × 65%",supõe jobs distribuídos por igual ao longo do ano (Octoverse: out/25 a set/26)
+jobs_ci_afetados_pct_mes,github,pessimista,1.286221,% dos jobs do mês,"jobs afetados / (45,4 bi / 12)",
+jobs_ci_afetados_mes,gitlab,pessimista,,jobs/mês,,não estimável: o GitLab não publica nº de pipelines/jobs do GitLab.com (ver criterios.md)
+diferenca_horas_por_organizacao_mes,gitlab-github,pessimista,35.684884,h/mês,"63,48 − 27,79",positivo: uma organização no GitLab passa mais horas por mês com incidente aberto
+diferenca_horas_organizacao_gitlab_mes,gitlab,pessimista,2319517.476852,horas-organização/mês,"35,68 h/mês × 100.000 organizações × 65%",horas a mais em relação ao que seria com os números do GitHub
+horas_extras_por_frequencia_github,github,central,5.251667,h/mês,"(11,17 − 7,17) incidentes/mês × 78,8 min","H-F: custo, por organização, dos incidentes a mais publicados pelo GitHub"
+horas_extras_por_duracao_gitlab,gitlab,central,13.284014,h/mês,"7,17 incidentes/mês × (190,0 − 78,8) min","H-R: custo, por organização, de os incidentes do GitLab durarem mais"

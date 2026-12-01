@@ -1,0 +1,31 @@
+tipo,chave,plataforma,recorte,valor,unidade,descricao,fonte,url,acesso
+publico,organizacoes,github,,4000000.000000,organizações,"Organizações no GitHub (""4 mi+"", piso declarado)",About GitHub,https://github.com/about,2026-11-19
+publico,desenvolvedores,github,,225000000.000000,desenvolvedores,"Desenvolvedores no GitHub (""225 mi+"", contas, não ativos)",About GitHub,https://github.com/about,2026-11-19
+publico,jobs_actions_ano,github,,45400000000.000000,jobs/ano,Jobs do GitHub Actions de 01/10/2025 a 30/09/2026,Octoverse 2026,https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/,2026-11-19
+publico,organizacoes,gitlab,,100000.000000,organizações,"Organizações que usam GitLab (""100 mil+"", inclui self-managed)",GitLab by the numbers,https://about.gitlab.com/jobs/,2026-11-19
+publico,usuarios,gitlab,,50000000.000000,usuários,"Usuários registrados no GitLab (""50 mi+"", jun/2026)",About GitLab,https://about.gitlab.com/company/,2026-11-19
+publico,fracao_media_actions,github,,0.280000,fração,Workflows afetados em média no incidente de Actions de 09/11/2026,GitHub Status,https://www.githubstatus.com/incidents/tp8cghg7tlc4,2026-11-19
+publico,fracao_pico_actions,github,,0.650000,fração,Pico de workflows afetados no mesmo incidente,GitHub Status,https://www.githubstatus.com/incidents/tp8cghg7tlc4,2026-11-19
+medido,n_incidentes,github,equivalentes,134.000000,incidentes no ano,Incidentes publicados (comparáveis),incidentes.csv (etapa 02),,
+medido,incidentes_mes,github,equivalentes,11.166667,incidentes/mês,Média de incidentes por mês,incidentes.csv (etapa 02),,
+medido,q1_min,github,equivalentes,39.982500,min,Q1 da duração,incidentes.csv (etapa 02),,
+medido,mediana_min,github,equivalentes,78.775000,min,Mediana da duração,incidentes.csv (etapa 02),,
+medido,horas_unidas_mes,github,equivalentes,27.794745,h/mês,Horas com incidente aberto por mês (janelas unidas),incidentes.csv (etapa 02),,
+medido,n_incidentes,github,ci_cd,79.000000,incidentes no ano,Incidentes publicados (comparáveis),incidentes.csv (etapa 02),,
+medido,incidentes_mes,github,ci_cd,6.583333,incidentes/mês,Média de incidentes por mês,incidentes.csv (etapa 02),,
+medido,q1_min,github,ci_cd,41.520000,min,Q1 da duração,incidentes.csv (etapa 02),,
+medido,mediana_min,github,ci_cd,80.200000,min,Mediana da duração,incidentes.csv (etapa 02),,
+medido,horas_unidas_mes,github,ci_cd,14.445255,h/mês,Horas com incidente aberto por mês (janelas unidas),incidentes.csv (etapa 02),,
+medido,n_incidentes,gitlab,equivalentes,86.000000,incidentes no ano,Incidentes publicados (comparáveis),incidentes.csv (etapa 02),,
+medido,incidentes_mes,gitlab,equivalentes,7.166667,incidentes/mês,Média de incidentes por mês,incidentes.csv (etapa 02),,
+medido,q1_min,gitlab,equivalentes,98.115000,min,Q1 da duração,incidentes.csv (etapa 02),,
+medido,mediana_min,gitlab,equivalentes,189.990000,min,Mediana da duração,incidentes.csv (etapa 02),,
+medido,horas_unidas_mes,gitlab,equivalentes,63.479630,h/mês,Horas com incidente aberto por mês (janelas unidas),incidentes.csv (etapa 02),,
+medido,n_incidentes,gitlab,ci_cd,37.000000,incidentes no ano,Incidentes publicados (comparáveis),incidentes.csv (etapa 02),,
+medido,incidentes_mes,gitlab,ci_cd,3.083333,incidentes/mês,Média de incidentes por mês,incidentes.csv (etapa 02),,
+medido,q1_min,gitlab,ci_cd,97.870000,min,Q1 da duração,incidentes.csv (etapa 02),,
+medido,mediana_min,gitlab,ci_cd,162.650000,min,Mediana da duração,incidentes.csv (etapa 02),,
+medido,horas_unidas_mes,gitlab,ci_cd,22.123241,h/mês,Horas com incidente aberto por mês (janelas unidas),incidentes.csv (etapa 02),,
+suposicao,fracao_otimista,ambas,otimista,0.050000,fração,"incidentes/mês × Q1 da duração; 5% afetados (suposição do grupo, sem fonte)",suposição do grupo,,2026-11-19
+suposicao,fracao_central,ambas,central,0.280000,fração,incidentes/mês × mediana da duração; 28% afetados (média do incidente de 09/11/2026),GitHub Status,https://www.githubstatus.com/incidents/tp8cghg7tlc4,2026-11-19
+suposicao,fracao_pessimista,ambas,pessimista,0.650000,fração,horas unidas medidas (todo o tempo com incidente aberto); 65% afetados (pico do incidente de 09/11/2026),GitHub Status,https://www.githubstatus.com/incidents/tp8cghg7tlc4,2026-11-19

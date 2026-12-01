@@ -56,6 +56,7 @@ Etapas atuais:
 | `etapas/04_triangulacao.py` | Extrai os 12 relatórios mensais locais e cruza com a normalização | `dados/brutos/github/relatorios_mensais.csv` e `resultados/tabelas/triangulacao.csv` |
 | `etapas/05_testes.py` | Testes de hipótese (Wilcoxon pareado, Poisson exato, Mann-Whitney, Welch no log), Cliff's δ e razão de taxas com IC 95% por bootstrap, por componente (Holm) e sensibilidades | `resultados/tabelas/testes.csv` e `resultados/tabelas/testes.md` |
 | `etapas/06_disponibilidade.py` | Disponibilidade mensal em várias definições (qualquer incidente, componentes equivalentes, só major/critical, um componente) ao lado do uptime oficial por componente e do projeto independente | `resultados/tabelas/disponibilidade.csv` e `resultados/figuras/disponibilidade.html` |
+| `etapas/07_impacto.py` | Traduz H-F e H-R em horas com incidente por organização, horas-organização e jobs do Actions afetados, em três cenários, com a fonte de cada número público | `resultados/tabelas/impacto_cenarios.csv`, `resultados/tabelas/impacto_fontes.csv` e `resultados/figuras/impacto.html` |
 
 Para baixar o que falta no cache (a única etapa que usa a internet, 1 req/s):
 
