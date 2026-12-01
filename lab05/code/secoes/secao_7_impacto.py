@@ -106,14 +106,15 @@ def frases(cenarios: pd.DataFrame, fontes: pd.DataFrame) -> list[str]:
             f"por mês** com algum serviço usado em incidente."
         ),
         (
-            f"**GitHub Actions:** com **45,4 bi de jobs por ano** ({_link(fontes, 'jobs_actions_ano', 'github')}), "
+            f"**GitHub Actions:** com **45,4 bi de jobs por ano** ({_link(fontes, 'jobs_actions_ano', 'github')}, acesso em 19/11/2026), "
             f"cerca de {grande(45.4e9 / 8760)} por hora, as {formatar(valor(cenarios, 'horas_incidente_ci_por_organizacao_mes', 'github'), 1)} h/mês "
             f"de incidente de CI/CD equivalem a **{quantidade(valor(cenarios, 'jobs_ci_afetados_mes', 'github'), 'jobs')} "
             f"potencialmente afetados por mês** "
             f"({formatar(valor(cenarios, 'jobs_ci_afetados_pct_mes', 'github'), 2)}% dos jobs do mês)."
         ),
         (
-            f"**GitLab:** com **100 mil organizações** ({_link(fontes, 'organizacoes', 'gitlab')}), isso equivale a "
+            f"**GitLab:** com **100 mil organizações** ({_link(fontes, 'organizacoes', 'gitlab')}, acesso em 19/11/2026) "
+            f"e a mesma fração de 28% afetada, isso equivale a "
             f"**{quantidade(valor(cenarios, 'horas_organizacao_afetadas_mes', 'gitlab'), 'horas-organização')} por mês**. "
             f"As {formatar(valor(cenarios, 'diferenca_horas_por_organizacao_mes', 'gitlab-github'), 1)} h/mês a mais "
             f"por organização em relação ao GitHub somam "
