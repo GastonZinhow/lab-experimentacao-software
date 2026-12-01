@@ -4,6 +4,12 @@ Análise dos dados de operação publicados nas páginas de status do GitHub
 (<https://www.githubstatus.com>) e do GitLab (<https://status.gitlab.com>),
 com triangulação nos relatórios oficiais de incidentes.
 
+**Entrega final:** [documento](../docs/documento.md) ·
+[roteiro da apresentação](../docs/apresentacao/roteiro.md) ·
+[repositório](https://github.com/GastonZinhow/lab-experimentacao-software) ·
+[GitHub Projects](https://github.com/users/GastonZinhow/projects) ·
+[dashboard local](http://localhost:8501) (depois de executar o comando abaixo)
+
 ## Estrutura
 
 ```text

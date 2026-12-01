@@ -1,6 +1,6 @@
 # Formato do documento e da apresentação
 
-> Decisão registrada para a issue #116.
+> Formato final adotado nas issues #117 e #118, a partir da decisão registrada na issue #116.
 
 ## Documento: dashboard + relatório navegável
 

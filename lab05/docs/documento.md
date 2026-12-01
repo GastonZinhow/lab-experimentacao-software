@@ -1,6 +1,16 @@
 # Confiabilidade operacional: GitHub.com × GitLab.com
 
-> Primeira versão do documento final da issue #116. Formato: dashboard + relatório navegável.
+> Documento final da issue #117. Formato: dashboard + relatório navegável. Todos os resultados
+> abaixo foram regenerados a partir dos dados reais; o arquivo de exemplo não foi usado.
+
+## Links da entrega
+
+- **Repositório:** [GastonZinhow/lab-experimentacao-software](https://github.com/GastonZinhow/lab-experimentacao-software)
+- **GitHub Projects:** [projetos do grupo](https://github.com/users/GastonZinhow/projects)
+- **Dashboard:** [código no repositório](https://github.com/GastonZinhow/lab-experimentacao-software/blob/main/lab05/code/dashboard.py) · [execução local](http://localhost:8501), depois do comando indicado ao final
+
+O grupo ainda não publicou o dashboard em hospedagem externa; por isso o link executável é local e
+o repositório é a fonte pública permanente. Nenhum endereço público foi inventado para esta entrega.
 
 ## Resumo executivo
 
@@ -32,15 +42,15 @@ em [plano_coleta.md](plano_coleta.md); decisões estatísticas, em
 
 ## 3. Sete categorias da pesquisa
 
-| Categoria | Aplicação e justificativa neste estudo |
-|---|---|
-| **Empírica** | Usa 423 incidentes observados em serviços reais, não exemplos inventados. |
-| **Observacional** | Não manipula plataforma, tráfego ou incidentes; observa retrospectivamente as páginas públicas. |
-| **Quantitativa** | Frequência, duração, disponibilidade e impacto são variáveis numéricas com regras explícitas. |
-| **Descritiva** | Resume populações de incidentes e suas distribuições; não procura mecanismo causal. |
-| **Comparativa** | Compara duas plataformas somente após mapear componentes equivalentes. |
-| **Correlacional** | Procura associação entre plataforma e frequência/duração; o nível é fraco para H-F e moderado para H-R após triangulação. |
-| **Estudo de campo** | Os dados surgiram da operação real, sem controle do ambiente pelo grupo. |
+| Eixo exigido | Classificação final | Aplicação e justificativa neste estudo |
+|---|---|---|
+| **1. Natureza** | **Aplicada** | Responde à decisão prática de quem escolhe ou opera uma plataforma e traduz o resultado em horas mensais de exposição. |
+| **2. Objetivos** | **Descritiva, com parte exploratória** | Descreve e compara frequência e duração; explorou limitações descobertas nas fontes. Não explica a causa. |
+| **3. Abordagem** | **Quantitativa, com apoio qualitativo** | Conclusões vêm de contagens, durações, testes e efeitos. Leitura de títulos e relatórios apenas classifica e confere dados. |
+| **4. Procedimentos** | **Pesquisa documental / dados de operação ex post facto, com triangulação** | Analisa registros públicos de fatos já ocorridos e confronta três tipos de fonte. Não é experimento, survey ou mineração de repositório. |
+| **5. Tempo** | **Longitudinal retrospectivo**, com comparação transversal das durações | Frequência é uma série de 12 meses pareados; durações reúnem todos os incidentes do período. |
+| **6. Controle** | **Observacional**, com controle apenas da comparabilidade | Nada foi manipulado; o grupo controlou janela, componentes, regras e sensibilidades. |
+| **7. Nível de evidência** | **Baixo a moderado**: moderado para H-R e baixo a moderado para H-F | Mostra associação, não causa. H-R é robusta e parcialmente triangulada; H-F tem 12 meses e depende da política de publicação. |
 
 A classificação completa, inclusive o que cada categoria **não** significa, está em
 [categorias.md](categorias.md).
@@ -142,3 +152,20 @@ python -m streamlit run lab05/code/dashboard.py
 ```
 
 O primeiro comando reconstrói e compara as saídas; o segundo abre as oito seções do dashboard.
+
+### Conferência final de reprodutibilidade
+
+Em **01/12/2026**, o repositório versionado foi extraído em uma pasta temporária, e foram removidos
+antes da execução: `code/resultados/`, `incidentes.csv` e `resumo_coleta.json`. O comando único foi
+então executado com `--verificar-reprodutibilidade`, usando somente os dados brutos reais em cache.
+
+- as 7 etapas terminaram duas vezes sem acessar a rede (0 requisições);
+- foram reconstruídos 423 incidentes reais: 290 do GitHub e 133 do GitLab;
+- o recorte comparável voltou a conter 134 incidentes do GitHub e 86 do GitLab;
+- as duas execuções produziram **390 arquivos determinísticos** na cópia limpa;
+- o SHA-256 do `incidentes.csv` regenerado foi
+  `0CA7AF2778A0DA2E652EEA1B5A742D96C8B5054FE8B9014D07E01B98400DE474`, idêntico ao arquivo
+  versionado.
+
+A diferença para a contagem de 392 em uma execução sobre a árvore existente são os dois `.gitkeep`
+removidos junto com as pastas de saída; eles não são resultados científicos.
